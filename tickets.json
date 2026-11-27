@@ -1,0 +1,11 @@
+[{
+		"name":	"Drake",
+		"ticket_id":	2,
+		"seat_no":	67,
+		"bus_id":	1
+	}, {
+		"name":	"Murtaza",
+		"ticket_id":	4,
+		"seat_no":	1,
+		"bus_id":	1
+	}]

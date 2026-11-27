@@ -1,0 +1,16 @@
+[{
+		"bus_id":	1,
+		"bus_route":	"A",
+		"total_seats":	67,
+		"aval_seats":	[false, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, false]
+	}, {
+		"bus_id":	2,
+		"bus_route":	"a-->b",
+		"total_seats":	9,
+		"aval_seats":	[true, true, true, true, true, true, true, true, true]
+	}, {
+		"bus_id":	3,
+		"bus_route":	"A-B",
+		"total_seats":	90,
+		"aval_seats":	[true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true]
+	}]
